@@ -1,0 +1,53 @@
+{% extends 'main/base.html' %}
+
+{% block title %}About - My Django App{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <h2>About This Application</h2>
+        <p>이 Django 웹 애플리케이션은 다음과 같은 특징을 가지고 있습니다:</p>
+        
+        <ul class="list-group mt-3">
+            <li class="list-group-item">
+                <strong>환경별 설정:</strong> 개발(dev)과 프로덕션(prod) 환경을 분리하여 관리
+            </li>
+            <li class="list-group-item">
+                <strong>Streamlit 배포 지원:</strong> 간편한 배포를 위한 최적화된 구조
+            </li>
+            <li class="list-group-item">
+                <strong>모듈화된 앱 구조:</strong> 메인 앱과 뷰 분리로 유지보수성 향상
+            </li>
+            <li class="list-group-item">
+                <strong>Bootstrap UI:</strong> 반응형 웹 인터페이스 지원
+            </li>
+        </ul>
+
+        <div class="mt-4">
+            <h3>기술 스택</h3>
+            <p>
+                <span class="badge bg-primary me-2">Django 5.2.5</span>
+                <span class="badge bg-success me-2">Python</span>
+                <span class="badge bg-info me-2">Bootstrap 5</span>
+                <span class="badge bg-warning me-2">python-dotenv</span>
+            </p>
+        </div>
+
+        <div class="mt-4">
+            <a href="{% url 'home' %}" class="btn btn-secondary">홈으로 돌아가기</a>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5>프로젝트 정보</h5>
+            </div>
+            <div class="card-body">
+                <p><strong>버전:</strong> 1.0.0</p>
+                <p><strong>생성일:</strong> 2025</p>
+                <p><strong>환경:</strong> {{ environment }}</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

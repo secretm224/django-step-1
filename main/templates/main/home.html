@@ -1,0 +1,36 @@
+{% extends 'main/base.html' %}
+
+{% block title %}홈 - My Django App{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-12">
+        <div class="jumbotron bg-primary text-white p-5 rounded">
+            <h1 class="display-4">환영합니다!</h1>
+            <p class="lead">Django 웹 애플리케이션에 오신 것을 환영합니다.</p>
+            <p>이 애플리케이션은 환경별 설정을 지원하며 Streamlit 배포를 위해 최적화되었습니다.</p>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">개발 환경</h5>
+                <p class="card-text">현재 환경: <strong>{{ environment }}</strong></p>
+                <p class="card-text">디버그 모드: <strong>{{ debug }}</strong></p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">About 페이지</h5>
+                <p class="card-text">애플리케이션에 대한 자세한 정보를 확인하세요.</p>
+                <a href="{% url 'about' %}" class="btn btn-primary">About 페이지 보기</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
